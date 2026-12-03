@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#ae315c">
+<title>Star-livestreaming</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="planner.css">
+</head>
+<body>
+<header class="top"><div class="wrap topin">
+  <div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Star-livestreaming</div>
+  <div class="topright"><a id="scheduleLogin" class="textbtn" hidden>登录查看已录入排期</a><span class="saved" id="saved"></span><button class="btn subtle" id="backup"></button></div>
+</div></header>
+<main class="wrap">
+<div id="reminderBanner" hidden role="status"></div>
+  <section class="hero">
+    <div class="herocopy"><h1>Star-livestreaming</h1><p>直播排课工作台 · 按班选课、安排直播人、管理开课提醒。</p></div>
+    <div class="art" aria-hidden="true"><div class="orbit"></div><div class="sheetback"></div><div class="sheet"><div class="ring r1"></div><div class="ring r2"></div><div class="sheethead"><span id="artmonth">12 月</span><b>● ● ●</b></div><div class="artgrid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><span class="play">▶</span><span class="livetag"><b>∙ıIı∙</b> LIVE</span><span class="star st1">✦</span><span class="star st2">✦</span></div>
+  </section>
+  <div class="actions"><nav id="nav" aria-label="工作台视图" class="tabs"></nav><div class="monthnav" id="monthnav"><button class="iconbtn" id="prev" aria-label="上个月"></button><button id="monthlabel" title="选择年月"></button><button class="iconbtn" id="next" aria-label="下个月"></button><button class="today" id="thismonth">本月</button></div></div>
+  <div id="content"></div>
+</main>
+<dialog id="dialog"><form id="form"></form></dialog>
+<input type="file" id="importfile" accept=".json,application/json" hidden>
+<div id="toast" class="toast" role="status"></div>
+<script src="calendar.js"></script><script src="model.js"></script><script src="schedule-data.js"></script><script src="poster.js"></script><script src="export.js"></script><script src="app.js"></script><script src="people.js"></script><script src="reminders.js"></script><script src="forms.js"></script>
+</body></html>
